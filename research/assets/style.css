@@ -263,11 +263,12 @@ a { text-decoration: none; color: inherit; }
   font-size: .68rem; font-weight: 700; letter-spacing: .8px;
   text-transform: uppercase; padding: 3px 9px; border-radius: 5px;
 }
-.badge-ieee    { background: rgba(59,130,246,.12); color: var(--blue); border: 1px solid rgba(59,130,246,.2); }
-.badge-journal { background: rgba(34,197,94,.1);   color: var(--green); border: 1px solid rgba(34,197,94,.2); }
-.badge-nlp     { background: rgba(168,85,247,.1);  color: var(--purple); border: 1px solid rgba(168,85,247,.2); }
-.badge-cv      { background: rgba(236,72,153,.1);  color: var(--pink); border: 1px solid rgba(236,72,153,.2); }
-.badge-new     { background: rgba(249,115,22,.1);  color: var(--orange); border: 1px solid rgba(249,115,22,.2); }
+.badge-ieee     { background: rgba(59,130,246,.12); color: var(--blue); border: 1px solid rgba(59,130,246,.2); }
+.badge-journal  { background: rgba(34,197,94,.1);   color: var(--green); border: 1px solid rgba(34,197,94,.2); }
+.badge-nlp      { background: rgba(168,85,247,.1);  color: var(--purple); border: 1px solid rgba(168,85,247,.2); }
+.badge-cv       { background: rgba(236,72,153,.1);  color: var(--pink); border: 1px solid rgba(236,72,153,.2); }
+.badge-security { background: rgba(6,182,212,.1);   color: var(--cyan); border: 1px solid rgba(6,182,212,.2); }
+.badge-new      { background: rgba(249,115,22,.1);  color: var(--orange); border: 1px solid rgba(249,115,22,.2); }
 .paper-venue-chip {
   display: flex; align-items: center; gap: 6px;
   font-size: .75rem; color: var(--text-dim);
@@ -320,10 +321,14 @@ a { text-decoration: none; color: inherit; }
   background: none; font-family: var(--font);
 }
 .paper-link:hover { color: var(--text); border-color: var(--border2); background: rgba(255,255,255,.05); }
-.paper-link-ieee   { border-color: rgba(59,130,246,.25);  color: var(--blue); }
-.paper-link-scholar { border-color: rgba(168,85,247,.25); color: var(--purple); }
-.paper-link-ieee:hover   { background: rgba(59,130,246,.08); }
-.paper-link-scholar:hover { background: rgba(168,85,247,.08); }
+.paper-link-ieee     { border-color: rgba(59,130,246,.25);  color: var(--blue); }
+.paper-link-nature   { border-color: rgba(248,113,113,.3);  color: #f87171; }
+.paper-link-springer { border-color: rgba(96,165,250,.3);   color: #60a5fa; }
+.paper-link-scholar  { border-color: rgba(168,85,247,.25);  color: var(--purple); }
+.paper-link-ieee:hover     { background: rgba(59,130,246,.08); }
+.paper-link-nature:hover   { background: rgba(248,113,113,.1); }
+.paper-link-springer:hover { background: rgba(96,165,250,.1); }
+.paper-link-scholar:hover  { background: rgba(168,85,247,.08); }
 
 /* Cite box */
 .cite-box {

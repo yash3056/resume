@@ -69,7 +69,7 @@
       </p>
       <div class="hero-stats">
         <div class="hstat" id="hstat-papers">
-          <span class="hstat-num" data-target="2">0</span>
+          <span class="hstat-num" data-target="4">0</span>
           <span class="hstat-lbl">Publications</span>
         </div>
         <div class="hstat-sep"></div>
@@ -79,7 +79,7 @@
         </div>
         <div class="hstat-sep"></div>
         <div class="hstat" id="hstat-venues">
-          <span class="hstat-num" data-target="2">0</span>
+          <span class="hstat-num" data-target="4">0</span>
           <span class="hstat-lbl">Venues</span>
         </div>
       </div>
@@ -103,7 +103,153 @@
       </div>
       <h2 class="sec-title">Published Papers</h2>
 
-      <!-- Paper 1 -->
+      <!-- Paper 1 (Nature Scientific Reports) -->
+      <article class="paper-card reveal" id="paper-phishing">
+        <div class="paper-year-col">
+          <span class="paper-year">2026</span>
+          <div class="paper-year-line"></div>
+        </div>
+        <div class="paper-body">
+          <div class="paper-top">
+            <div class="paper-badges">
+              <span class="badge badge-journal">Journal</span>
+              <span class="badge badge-security">Security &amp; Edge AI</span>
+              <span class="badge badge-new">Latest</span>
+            </div>
+            <div class="paper-venue-chip">
+              <i class="fas fa-book-open"></i> Scientific Reports
+            </div>
+          </div>
+          <h3 class="paper-title">
+            Context-less lightweight phishing domain detection for mobile and edge devices via INT8-quantized low-parameter transformer classifiers
+          </h3>
+
+          <!-- Abstract toggle -->
+          <div class="abstract-wrap">
+            <button class="abstract-toggle" id="abs-btn-3" aria-expanded="false">
+              <i class="fas fa-chevron-right"></i> Abstract
+            </button>
+            <div class="abstract-body" id="abs-body-3">
+              Mobile and edge devices are primary targets for phishing attacks executed via adversarial domain spoofing,
+              yet existing transformer-based domain classifiers typically exceed 86.9 million parameters, making them
+              impractical under strict memory and battery budgets. This paper proposes a context-less phishing detection
+              framework that analyzes only the domain string itself—eliminating the need to download or render malicious
+              page content while saving bandwidth and battery. We introduce and evaluate four lightweight transformer
+              classifier variants (PhishNet-10M, PhishNet-20M, PhishNet-45M, and PhishNet-85M) integrated with INT8
+              post-training quantization. The INT8-quantized PhishNet-10M configuration (~10.8M parameters) achieves
+              95.72% validation accuracy (with PhishNet-85M reaching 96.20%), outperforming sequential baselines (LSTMs,
+              GRUs, CNNs) and distilled transformers (such as TinyBERT) in both accuracy and resource efficiency for
+              real-world mobile deployment.
+            </div>
+          </div>
+
+          <p class="paper-authors">
+            <strong>Y.P. Narayan</strong>, A. Jain, A.K. Dubey, D. Vishwakarma, A. Kaur
+          </p>
+          <p class="paper-venue-full">
+            Scientific Reports, Vol. 16, Article 39195, Nature Portfolio
+          </p>
+
+          <div class="paper-links">
+            <a href="https://www.nature.com/articles/s41598-026-74278-w" target="_blank"
+              class="paper-link paper-link-nature" id="paper3-nature">
+              <i class="fas fa-external-link-alt"></i> Scientific Reports
+            </a>
+            <a href="https://doi.org/10.1038/s41598-026-74278-w" target="_blank"
+              class="paper-link paper-link-scholar" id="paper3-doi">
+              <i class="fas fa-link"></i> DOI
+            </a>
+            <button class="paper-link paper-link-cite" id="paper3-cite-btn" onclick="copyCite('paper3')">
+              <i class="fas fa-quote-right"></i> Cite
+            </button>
+          </div>
+          <div class="cite-box" id="cite-paper3">
+            <pre>@article{narayan2026phishing,
+  title   = {Context-less lightweight phishing domain detection for mobile and edge devices via INT8-quantized low-parameter transformer classifiers},
+  author  = {Narayan, Yash Prakash and Jain, Achin and Dubey, Arun Kumar and Vishwakarma, Deepak and Kaur, Arshpreet},
+  journal = {Scientific Reports},
+  volume  = {16},
+  pages   = {39195},
+  year    = {2026},
+  doi     = {10.1038/s41598-026-74278-w}
+}</pre>
+            <span class="cite-copied" id="cite-paper3-msg">Copied!</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Paper 2 (Springer IJCIS) -->
+      <article class="paper-card reveal" id="paper-llm-depression">
+        <div class="paper-year-col">
+          <span class="paper-year">2026</span>
+          <div class="paper-year-line"></div>
+        </div>
+        <div class="paper-body">
+          <div class="paper-top">
+            <div class="paper-badges">
+              <span class="badge badge-journal">Journal</span>
+              <span class="badge badge-nlp">NLP &amp; LLMs</span>
+              <span class="badge badge-new">Latest</span>
+            </div>
+            <div class="paper-venue-chip">
+              <i class="fas fa-book-open"></i> IJCIS (Springer)
+            </div>
+          </div>
+          <h3 class="paper-title">
+            ModernBert to LLaMA: a Benchmark Study of LLM Robustness for Depression Detection in Social Media Texts
+          </h3>
+
+          <!-- Abstract toggle -->
+          <div class="abstract-wrap">
+            <button class="abstract-toggle" id="abs-btn-4" aria-expanded="false">
+              <i class="fas fa-chevron-right"></i> Abstract
+            </button>
+            <div class="abstract-body" id="abs-body-4">
+              Analyzing social media text for early depression detection requires robust language models resilient to
+              shifts in data volume, preprocessing, and domain. This study presents a comprehensive benchmark evaluation
+              of prominent language models—including LLaMA-1B, LLaMA-3B, ModernBERT, BERT, GPT-2, and Pythia-1B—trained
+              on 50k and 100k subsets of Sentiment140 with and without text preprocessing and evaluated for
+              out-of-distribution generalization on the independent depression-focused DD-Kaggle dataset. While LLaMA-3B
+              achieves the highest in-distribution validation accuracy (92.33% on the 50k uncleaned subset), ModernBERT
+              achieves the top out-of-distribution test accuracy (72.42%), demonstrating that superior validation
+              performance does not always guarantee real-world generalization under domain shift.
+            </div>
+          </div>
+
+          <p class="paper-authors">
+            <strong>Y.P. Narayan</strong>, A.K. Dubey, A. Jain, A. Panwar, A. Varghese, O. Krejcar, L. Herout, H. Namazi
+          </p>
+          <p class="paper-venue-full">
+            International Journal of Computational Intelligence Systems, Springer Nature
+          </p>
+
+          <div class="paper-links">
+            <a href="https://link.springer.com/article/10.1007/s44196-026-01636-x" target="_blank"
+              class="paper-link paper-link-springer" id="paper4-springer">
+              <i class="fas fa-external-link-alt"></i> SpringerLink
+            </a>
+            <a href="https://doi.org/10.1007/s44196-026-01636-x" target="_blank"
+              class="paper-link paper-link-scholar" id="paper4-doi">
+              <i class="fas fa-link"></i> DOI
+            </a>
+            <button class="paper-link paper-link-cite" id="paper4-cite-btn" onclick="copyCite('paper4')">
+              <i class="fas fa-quote-right"></i> Cite
+            </button>
+          </div>
+          <div class="cite-box" id="cite-paper4">
+            <pre>@article{narayan2026modernbert,
+  title   = {ModernBert to LLaMA: a Benchmark Study of LLM Robustness for Depression Detection in Social Media Texts},
+  author  = {Narayan, Yash Prakash and Dubey, Arun Kumar and Jain, Achin and Panwar, Arvind and Varghese, Alex and Krejcar, Ondrej and Herout, Lukas and Namazi, Hamidreza},
+  journal = {International Journal of Computational Intelligence Systems},
+  year    = {2026},
+  doi     = {10.1007/s44196-026-01636-x}
+}</pre>
+            <span class="cite-copied" id="cite-paper4-msg">Copied!</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Paper 3 -->
       <article class="paper-card reveal" id="paper-depression">
         <div class="paper-year-col">
           <span class="paper-year">2026</span>
@@ -114,7 +260,6 @@
             <div class="paper-badges">
               <span class="badge badge-ieee">IEEE</span>
               <span class="badge badge-nlp">NLP</span>
-              <span class="badge badge-new">Latest</span>
             </div>
             <div class="paper-venue-chip">
               <i class="fas fa-microchip"></i> ICSCS 2026

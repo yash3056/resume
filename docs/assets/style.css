@@ -701,6 +701,10 @@ section { padding: 6rem 0; }
 }
 .pub-link-ieee   { color: #00629B; border-color: rgba(0,98,155,0.4); background: rgba(0,98,155,0.08); }
 .pub-link-ieee:hover { background: rgba(0,98,155,0.18); }
+.pub-link-nature { color: #f87171; border-color: rgba(248,113,113,0.35); background: rgba(248,113,113,0.08); }
+.pub-link-nature:hover { background: rgba(248,113,113,0.18); }
+.pub-link-springer { color: #60a5fa; border-color: rgba(96,165,250,0.35); background: rgba(96,165,250,0.08); }
+.pub-link-springer:hover { background: rgba(96,165,250,0.18); }
 .pub-link-scholar { color: var(--accent2); border-color: rgba(94,234,212,0.3); background: rgba(94,234,212,0.06); }
 .pub-link-scholar:hover { background: rgba(94,234,212,0.14); }
 
